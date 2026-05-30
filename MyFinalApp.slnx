@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyAppSetup/MyAppSetup.vdproj" Type="Installer" />
+  <Project Path="MyFinalApp/MyFinalApp.vbproj" Id="02562087-af9f-459a-a54e-f15c285f5933" />
+</Solution>
